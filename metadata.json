@@ -1,0 +1,5 @@
+{
+  "name": "E-Vet Rwanda",
+  "description": "National digital veterinary services platform connecting farmers and pet owners with verified professionals across Rwanda.",
+  "requestFramePermissions": ["geolocation"]
+}
